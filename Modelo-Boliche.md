@@ -1,4 +1,4 @@
-![Modelo Boliche](https://github.com/LPC-Ltda/Capitan/blob/master/Boliche.jpeg)
+![Modelo Boliche](https://github.com/LPC-Ltda/boliche/blob/main/Boliche.jpeg)
 
 ```
 $ rails g scaffold Empleado rut nombre apellido_paterno apellido_materno rol email rol_id:integer:index empresa_id:integer:index usuario_id:integer:index estado creado_por actualizado_por
